@@ -6,8 +6,6 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=LakshmiPravalika79&style=for-the-badge&color=0d1117&label=PROFILE+VIEWS)
-&nbsp;
 ![GitHub followers](https://img.shields.io/github/followers/LakshmiPravalika79?style=for-the-badge&color=0d1117&labelColor=161b22&logo=github)
 &nbsp;
 ![Open to Internships](https://img.shields.io/badge/Open%20To-Internships%20%26%20Collabs-3fb950?style=for-the-badge&labelColor=161b22)
@@ -24,7 +22,6 @@ class LakshmiPravalika:
     focus      = ["Cybersecurity", "AI/ML", "Full-Stack Dev", "DevOps"]
     currently  = ["AI Agents", "Secure System Design", "MLOps"]
     open_to    = ["Internships", "Open Source", "Collaborations"]
-    fun_fact   = "I debug at 2AM and call it productivity 🌙"
 ```
 
 ---
@@ -39,7 +36,6 @@ class LakshmiPravalika:
 | 🤖 **AI / ML** | GenAI apps, medical imaging AI, NLP, recommendation engines |
 | 🌐 **Full-Stack** | React + FastAPI/Node.js apps, e-commerce, management systems |
 | ⚙️ **DevOps / MLOps** | Docker, Jenkins, CI/CD pipelines, FastAPI model serving |
-| 🏥 **AI for Healthcare** | Deep learning on X-ray imaging, patient data systems |
 
 </div>
 
